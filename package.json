@@ -1,0 +1,23 @@
+{
+  "name": "offer-site",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "lint": "astro check && node tests/content.test.mjs --source",
+    "test": "npm run build && node tests/content.test.mjs"
+  },
+  "dependencies": {
+    "@sentry/browser": "^11.30.0",
+    "astro": "^5.18.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.0"
+  }
+}
