@@ -1,0 +1,28 @@
+---
+import '../styles/global.css';
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:,">
+<title>Your company, on free-tier infrastructure | The $0 Firm</title>
+<meta name="description" content="Zero-licence internal platforms for small teams: SSO, isolated employee workspaces, internal apps, and an AI agent workforce on free-tier cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<slot />
+<script>
+  import { init } from '@sentry/browser';
+  init({
+    dsn: 'https://e05b0f8c8f7f7fa3c1a7db4ed3f36d1b@o4512694791378000.ingest.de.sentry.io/4512694792945744',
+    environment: 'production',
+    tracesSampleRate: 0,
+  });
+</script>
+<script src="../scripts/main.js"></script>
+</body>
+</html>
